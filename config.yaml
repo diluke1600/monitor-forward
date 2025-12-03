@@ -1,0 +1,20 @@
+mysql:
+  # MySQL 连接 DSN，格式示例：
+  # 用户名:密码@tcp(地址:端口)/数据库?charset=utf8mb4&parseTime=True&loc=Local
+  dsn: "user:password@tcp(127.0.0.1:3306)/db?charset=utf8mb4&parseTime=True&loc=Local"
+
+monitor_interval: "60s" # 监控间隔，支持 Go duration 格式：5s、1m、2m30s 等
+
+feishu:
+  webhook_url: "https://open.feishu.cn/open-apis/bot/v2/hook/737e4f7c-e069-4ecf-b4b5-df998d823706"
+  title_prefix: "[业务监控告警]" # 可选，报警标题前缀
+
+rules:
+  - name: "待处理任务数"
+    description: "待处理任务数超过 100 条"
+    sql: "SELECT COUNT(*) FROM forward_task WHERE state = 'Pending'"
+    threshold: 1
+    compare: ">" # 支持 >, >=, <, <=, ==, !=
+
+
+

@@ -1,0 +1,7 @@
+[monitor] 2025/12/03 22:00:19 service_windows.go:75: ping mysql failed: dial tcp 10.118.0.70:33306: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[monitor] 2025/12/03 22:09:25 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
+[monitor] 2025/12/03 22:09:34 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
+[monitor] 2025/12/03 22:10:37 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
+[monitor] 2025/12/03 22:10:59 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
+[monitor] 2025/12/03 22:11:05 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
+[monitor] 2025/12/03 22:11:13 service_windows.go:75: ping mysql failed: dial tcp 127.0.0.1:3306: connectex: No connection could be made because the target machine actively refused it.
